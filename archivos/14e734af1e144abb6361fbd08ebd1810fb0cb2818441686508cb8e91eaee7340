@@ -1,0 +1,2 @@
+// Dirección de la base de datos privada. No da acceso a nada por sí sola: lo deciden las normas de firebase/reglas.json.
+const BASE = window.PRUEBA || { bd: 'https://horarios-2b9fe-default-rtdb.europe-west1.firebasedatabase.app', clave: 'AIzaSyBFkglx0HGTHN5DS1Ivkw2t4a-V7iS43e4', correo: 'horarios-2b9fe.firebaseapp.com' };
